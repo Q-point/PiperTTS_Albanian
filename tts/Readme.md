@@ -1,1 +1,0 @@
-python albanian_tts.py "Përshëndetje botë" --voice ilir
